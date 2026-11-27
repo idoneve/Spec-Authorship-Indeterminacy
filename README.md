@@ -5,6 +5,8 @@
 Our team is participating in the **MSR 2027 Mining Challenge** using the **SpecMine** dataset
 Specification can be found here: **<https://2027.msrconf.org/track/msr-2027-mining-challenge>**
 
+GitHub repository: **<https://github.com/idoneve/Spec-Authorship-Indeterminacy>**
+
 Software developers are increasingly using AI agents to write technical specification files (`spec.md`). This project aims to build an AI classifier that analyzes specification files and predicts whether **AI was used at any point in creating a specific file**.
 
 The project has since shifted to testing whether LLM judges can tell when a
@@ -16,12 +18,12 @@ classifiers are each scored against those provenance labels. The write-up is in
 
 ## Installation
 
-From the `FinalProject-CS440` directory (the directory containing this README),
+From the `Spec-Authorship-Indeterminacy` directory (the directory containing this README),
 install the package and its dependencies into the Python environment you intend
 to use:
 
 ```bash
-cd path/to/FinalProject-CS440
+cd path/to/Spec-Authorship-Indeterminacy
 python -m pip install -e ".[dev]"
 ```
 
@@ -250,7 +252,8 @@ One author labeled specs by hand in `show_specs.ipynb` in two batches:
 currently holds the same rows, so the notebooks train on the hand labels. The
 LLM labeling runs are kept for comparison: `claude_labels1.csv` and
 `claude_labels2.csv` (Claude), and `gemini_labels1.csv` to `gemini_labels3.csv`
-(Gemini, with different prompts). All label files use
+(Gemini: run 1 used the simple prompt, run 2 the favor-non-AI prompt, run 3 the
+same category rubric as the Claude labels). All label files use
 `repo_id,spec_id,label,confidence,reasoning`.
 
 Run the provenance comparison from the repository root:
@@ -265,10 +268,21 @@ training, prints AUC with bootstrap intervals and balanced accuracy, and writes
 `data/labeled_data/provenance_cv_results.csv` (or the path given as its one
 argument). It needs the cached parquets and Markdown for all 335 specs.
 
+Reproduce the label-comparison numbers in the paper (Tables 1 and 2, the
+Cohen's kappa between runs, and the paired bootstrap of human vs LLM AUC):
+
+```bash
+python -m specmine.label_tables
+```
+
+It reads only the CSVs in `data/labeled_data/` and prints the tables. The
+ordinary-paths columns also need `data/data/spec_files.parquet` (downloaded by
+`notebooks/data_init.ipynb`); without it those columns are skipped.
+
 ## Project Structure
 
 ```text
-FinalProject-CS440/
+Spec-Authorship-Indeterminacy/
 ├── .gitignore                   # Excludes local data, models, and generated files
 ├── README.md                    # Installation, workflows, and project guide
 ├── data/                        # Shared local cache and outputs
@@ -303,6 +317,7 @@ FinalProject-CS440/
 │       ├── diagnostics.py       # Training-loss and tuning diagnostics
 │       ├── evaluate.py          # Model evaluation and prediction outputs
 │       ├── features.py          # Feature preparation
+│       ├── label_tables.py      # Paper Tables 1-2 from the label CSVs
 │       ├── labeling.py          # Leakage-safe review selection and matching
 │       ├── labels.py            # Label CSV parsing and validation
 │       ├── migrate_cache.py     # Copies an older local cache to data/
