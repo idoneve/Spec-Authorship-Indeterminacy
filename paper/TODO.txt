@@ -38,7 +38,7 @@ The sections below are empty or need checking.
     - Practical takeaway: do not use LLM judges as ground truth for
       AI-authorship studies; use provenance where it exists.
 
-[ ] 7.1 Summary
+[X] 7.1 Summary
     One paragraph restating RQ1-RQ3 and their answers.
 
 [ ] 7.2 Future Work
