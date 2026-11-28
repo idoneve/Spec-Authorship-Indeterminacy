@@ -10,7 +10,7 @@ The sections below are empty or need checking.
 1. EMPTY SECTIONS TO WRITE
 --------------------------
 
-[ ] 1.1 Background and Motivation
+[X] 1.1 Background and Motivation
     - Spec-driven development and AI agents writing spec.md files.
     - Studies and tools increasingly use LLMs as judges to label AI-written
       content; if the judge is wrong, every downstream result inherits it.
