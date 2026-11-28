@@ -30,6 +30,9 @@ AI agents are increasingly used to draft software specification files, yet repos
 
 \section{Introduction}
 \subsection{Background and Motivation}
+In software engineering, specifications (spec) files are used to define requirements, implementation goals, expected behavior, and other core characteristics. These software specifications are generally stored as markdown files, such as spec.md. With the increase in AI usage, software engineers have begun using AI agents to assist in generating these files. As AI agents have become increasingly capable of producing comprehensive specifications, tools have also been developed to distinguish between human and AI generated content. It is important to understand how these files are being generated as they guide the implementation of software. Knowing the author and source of a specification can influence how developers and reviewers assess its authenticity and reliability.
+
+The motivation for this project is to understand how easy or difficult it may be to distinguish between human and AI content in the scope of software spec files. As software engineers, it is useful to understand how accurately we can identify AI-generated content so that we can make more informed decisions about incorporating AI into our own development practices. The results of this project can help inform our understanding of AI as a software development tool, both for writing specifications and evaluating their source. This is particularly interesting because we are using AI to determine whether AI was used in the first place, so there is potential for inaccuracies on both sides if the AI generated results are treated as ground truth.
 
 \subsection{Research Questions}
 We ask whether AI involvement in a specification file can be recognized from its text, and in particular whether LLM judges, which are often used to label such data, can do so.
