@@ -51,6 +51,9 @@ We ask whether AI involvement in a specification file can be recognized from its
 \end{itemize}
 
 \section{Related Work}
+Several methods have already been developed to determine if a text is AI generated or human generated. The most effective detectors focus on one specific setting, so our focus solely on spec files should result in more positive results. Many AI generated texts incldue watermarking, which involves embedding detectable patterns into the text during generation, making it easier to spot when run through another AI agent built for finding this content. Human content, however, can also contain similar content causing inaccuracies in the detection results. These limitations raise concerns about the effectiveness of AI detection agents \cite{sadasivan2025}.
+
+
 
 \section{Dataset}
 \subsection{The SpecMine Corpus}
@@ -235,6 +238,12 @@ Trained on the human labels instead, the classifiers learned no usable signal (F
 \subsection{Future Work}
 
 \begin{thebibliography}{9}
+
+\bibitem{sadasivan2025}
+V. S. Sadasivan et al.,
+``Can AI-Generated Text be Reliably Detected?''
+Transactions on Machine Learning Research, 2025.
+
 \bibitem{specmine2027}
 S. Agarwal, A. Singhal, T. Breaux, and B. Vasilescu, ``SpecMine: A Large-Scale Corpus of Spec-Driven Development Artifacts,'' in \textit{Proc. 24th Int. Conf. Mining Software Repositories (MSR '27)}, Dublin, Ireland, 2027, doi: 10.48550/arXiv.2608.25202.
 
