@@ -236,7 +236,7 @@ Trained on the human labels instead, the classifiers learned no usable signal (F
 
 \section{Conclusion}
 \subsection{Summary}
-
+This study investigated the ability and accuracy of LLM judges, human readers, and supervised classifiers to identify AI text in software specification files. RQ1 questions if LLM judges' labels of AI involvement agree with evidence of AI involvement recorded in commit history. The study found that LLM judges performed near the level of random guessing when compared against commit history, regardless of the prompt used. RQ2 questions if a human reader can, given only the text of a specification, separate files with recorded AI involvement from files without it. The study found that blind human evaluation consistently achieved higher accuracy than LLM evaluation, suggesting there are patterns LLMs still fail to recognize. RQ3 asks if supervised classifiers trained on the text can recover AI involvement, and if so what signal do they rely on. The study found that these supervised classifiers relied primarily on specification formatting rather than reliable indicators of AI involvement, meaning that high performance against LLM-generated labels shows agreement with the LLM judges rather than accurate detection. Overall, these findings suggest that LLM generated labels should not be used as absolute truth in AI authorship studies, and that software engineers should document their AI usage to remove authorship doubt from their work. 
 \subsection{Future Work}
 
 \begin{thebibliography}{9}
