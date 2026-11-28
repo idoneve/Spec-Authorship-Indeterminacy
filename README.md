@@ -307,7 +307,6 @@ Spec-Authorship-Indeterminacy/
 │   └── figures/                 # Generated result plots
 ├── paper/
 │   ├── main.tex                 # MSR 2027 challenge paper
-│   ├── TODO.txt                 # Sections still to write
 │   └── run-*/                   # Figures from the results-notebook runs in the paper
 ├── src/
 │   └── specmine/
