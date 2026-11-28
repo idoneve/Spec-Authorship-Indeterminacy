@@ -41,7 +41,7 @@ The sections below are empty or need checking.
 [X] 7.1 Summary
     One paragraph restating RQ1-RQ3 and their answers.
 
-[ ] 7.2 Future Work
+[X] 7.2 Future Work
     - Second (and third) independent blind labeler; inter-rater agreement.
     - Verified human negatives (pre-ChatGPT specs from outside SpecMine).
     - More provenance positives at ordinary paths to narrow the intervals.
