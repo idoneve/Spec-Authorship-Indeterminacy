@@ -17,7 +17,7 @@ The sections below are empty or need checking.
     - Why specs matter: they drive the code agents generate, and reviewers
       may trust them differently depending on who wrote them.
 
-[ ] 2 Related Work
+[X] 2 Related Work
     - AI-generated text detection (detectors, watermarking, known weaknesses).
     - LLM-as-a-judge reliability and self-preference.
     - Spec-driven development / SpecMine itself.
